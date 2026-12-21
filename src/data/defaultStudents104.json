@@ -1,0 +1,2461 @@
+[
+  {
+    "classRoll": "105",
+    "updatedAt": "2026-09-27T07:15:53.420Z",
+    "regNo": "2113200017",
+    "studentName": "প্রিতম সরকার",
+    "department": "বিজ্ঞান",
+    "groupSubjects": [
+      "পদার্থবিজ্ঞান",
+      "রসায়ন",
+      "জীববিজ্ঞান"
+    ],
+    "year": "২০২৪-২০২৫",
+    "id": "STU-1790062650067",
+    "session": "২০২৪-২০২৫",
+    "subjectMarks": {},
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "fourthSubject": "কৃষিশিক্ষা",
+    "createdAt": "2026-09-22T07:37:30.067Z"
+  },
+  {
+    "regNo": "3200075",
+    "classRoll": "211",
+    "updatedAt": "2026-09-25T16:14:17.681Z",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "id": "STU-1790227408174",
+    "studentName": "দেবীকা মন্ডল",
+    "groupSubjects": [
+      "ভূগোল",
+      "পৌরনীতি ও সুশাসন",
+      "সমাজকর্ম"
+    ],
+    "session": "২০২৫-২০২৬",
+    "createdAt": "2026-09-24T05:23:28.174Z",
+    "subjectMarks": {},
+    "department": "মানবিক",
+    "year": "২০২৫-২০২৬",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ]
+  },
+  {
+    "department": "মানবিক",
+    "createdAt": "2026-08-06T03:25:17.402Z",
+    "fourthSubject": "সংস্কৃত",
+    "regNo": "2213486066",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "updatedAt": "2026-09-25T16:14:17.673Z",
+    "year": "২০২৫-২০২৬",
+    "classRoll": "231",
+    "groupSubjects": [
+      "পৌরনীতি ও সুশাসন",
+      "সমাজকর্ম",
+      "ভূগোল"
+    ],
+    "studentName": "বৈশাখী মন্ডল",
+    "subjectMarks": {},
+    "id": "STU-1785986717402",
+    "session": "২০২৫-২০২৬"
+  },
+  {
+    "session": "২০২৪-২০২৫",
+    "year": "২০২৪-২০২৫",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "classRoll": "307",
+    "regNo": "2013522495",
+    "updatedAt": "2026-09-25T16:14:17.680Z",
+    "subjectMarks": {},
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "studentName": "মৈত্রী মন্ডল",
+    "createdAt": "2026-09-22T07:39:29.946Z",
+    "id": "STU-1790062769946",
+    "department": "মানবিক",
+    "groupSubjects": [
+      "ভূগোল",
+      "পৌরনীতি ও সুশাসন",
+      "সমাজকর্ম"
+    ]
+  },
+  {
+    "fourthSubject": "কৃষিশিক্ষা",
+    "session": "২০২৪-২০২৫",
+    "createdAt": "2026-09-22T07:40:43.321Z",
+    "studentName": "কুহেলী জোদ্দার",
+    "regNo": "2113199395",
+    "updatedAt": "2026-09-25T16:14:17.681Z",
+    "classRoll": "308",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "id": "STU-1790062843321",
+    "subjectMarks": {},
+    "department": "মানবিক",
+    "groupSubjects": [
+      "ভূগোল",
+      "পৌরনীতি ও সুশাসন",
+      "সমাজকর্ম"
+    ],
+    "year": "২০২৪-২০২৫"
+  },
+  {
+    "id": "STU-1790062900624",
+    "department": "মানবিক",
+    "groupSubjects": [
+      "ভূগোল",
+      "পৌরনীতি ও সুশাসন",
+      "সমাজকর্ম"
+    ],
+    "studentName": "বাধন মহালদার",
+    "createdAt": "2026-09-22T07:41:40.624Z",
+    "session": "২০২৪-২০২৫",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "subjectMarks": {},
+    "classRoll": "311",
+    "year": "২০২৪-২০২৫",
+    "updatedAt": "2026-09-25T16:14:17.681Z",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "regNo": "2113199406"
+  },
+  {
+    "subjectMarks": {},
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন"
+    ],
+    "classRoll": "312",
+    "updatedAt": "2026-09-25T16:14:17.681Z",
+    "studentName": "প্রিন্স হালদার",
+    "regNo": "20173514234",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "year": "২০২৪-২০২৫",
+    "department": "মানবিক",
+    "session": "২০২৪-২০২৫",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "createdAt": "2026-09-22T07:42:56.948Z",
+    "id": "STU-1790062976948"
+  },
+  {
+    "studentName": "শম্পা বিশ্বাস",
+    "createdAt": "2026-09-22T07:44:13.452Z",
+    "subjectMarks": {},
+    "groupSubjects": [
+      "ভূগোল",
+      "পৌরনীতি ও সুশাসন",
+      "সমাজকর্ম"
+    ],
+    "year": "২০২৪-২০২৫",
+    "department": "মানবিক",
+    "id": "STU-1790063053452",
+    "session": "২০২৪-২০২৫",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "regNo": "2113199500",
+    "classRoll": "314",
+    "updatedAt": "2026-09-25T16:14:17.681Z",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ]
+  },
+  {
+    "classRoll": "318",
+    "regNo": "2113199506",
+    "updatedAt": "2026-09-25T16:14:17.681Z",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "subjectMarks": {},
+    "department": "মানবিক",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "session": "২০২৪-২০২৫",
+    "id": "STU-1790226451423",
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন"
+    ],
+    "year": "২০২৪-২০২৫",
+    "studentName": "দেবী মহালদার",
+    "createdAt": "2026-09-24T05:07:31.423Z"
+  },
+  {
+    "classRoll": "319",
+    "updatedAt": "2026-09-25T16:14:17.681Z",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "fourthSubject": "কৃষিশিক্ষা",
+    "regNo": "2113199507",
+    "department": "মানবিক",
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন"
+    ],
+    "id": "STU-1790226519571",
+    "session": "২০২৪-২০২৫",
+    "subjectMarks": {},
+    "year": "২০২৪-২০২৫",
+    "studentName": "উমা মন্ডল",
+    "createdAt": "2026-09-24T05:08:39.571Z"
+  },
+  {
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "fourthSubject": "কৃষিশিক্ষা",
+    "department": "মানবিক",
+    "regNo": "2113199513",
+    "createdAt": "2026-09-24T05:09:46.167Z",
+    "id": "STU-1790226586167",
+    "updatedAt": "2026-09-25T16:14:17.681Z",
+    "classRoll": "323",
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন"
+    ],
+    "subjectMarks": {},
+    "year": "২০২৪-২০২৫",
+    "session": "২০২৪-২০২৫",
+    "studentName": "পুস্পিতা সরকার"
+  },
+  {
+    "subjectMarks": {},
+    "createdAt": "2026-09-24T05:13:53.268Z",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "id": "STU-1790226833268",
+    "year": "২০২৪-২০২৫",
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন"
+    ],
+    "updatedAt": "2026-09-25T16:14:17.681Z",
+    "classRoll": "326",
+    "studentName": "হিরা সরকার",
+    "session": "২০২৪-২০২৫",
+    "regNo": "2113199517",
+    "department": "মানবিক"
+  },
+  {
+    "id": "STU-1790226987862",
+    "subjectMarks": {},
+    "regNo": "2113200035",
+    "fourthSubject": "জীববিজ্ঞান",
+    "studentName": "পায়েল ঘরামী",
+    "year": "২০২৪-২০২৫",
+    "createdAt": "2026-09-24T05:16:27.862Z",
+    "groupSubjects": [
+      "পদার্থবিজ্ঞান",
+      "রসায়ন",
+      "জীববিজ্ঞান"
+    ],
+    "updatedAt": "2026-09-25T16:14:17.681Z",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "classRoll": "338",
+    "department": "বিজ্ঞান",
+    "session": "২০২৪-২০২৫"
+  },
+  {
+    "year": "২০২৪-২০২৫",
+    "fourthSubject": "পৌরনীতি ও সুশাসন",
+    "regNo": "2113200037",
+    "studentName": "অরিত্র বিশ্বাস",
+    "updatedAt": "2026-09-25T16:14:17.681Z",
+    "classRoll": "346",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন"
+    ],
+    "subjectMarks": {},
+    "id": "STU-1790227173757",
+    "createdAt": "2026-09-24T05:19:33.757Z",
+    "session": "২০২৪-২০২৫",
+    "department": "মানবিক"
+  },
+  {
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "subjectMarks": {},
+    "fourthSubject": "কৃষিশিক্ষা",
+    "regNo": "2113200039",
+    "createdAt": "2026-09-24T05:20:41.500Z",
+    "classRoll": "347",
+    "session": "২০২৪-২০২৫",
+    "updatedAt": "2026-09-25T16:14:17.681Z",
+    "studentName": "অনিক বিশ্বাস",
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "অর্থনীতি"
+    ],
+    "department": "মানবিক",
+    "id": "STU-1790227241500",
+    "year": "২০২৪-২০২৫"
+  },
+  {
+    "session": "২০২৪-২০২৫",
+    "subjectMarks": {},
+    "studentName": "দেবীকা মন্ডল",
+    "department": "মানবিক",
+    "classRoll": "352",
+    "updatedAt": "2026-09-27T07:15:02.264Z",
+    "id": "STU-1790493302264",
+    "year": "২০২৪-২০২৫",
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন"
+    ],
+    "regNo": "2113200075",
+    "createdAt": "2026-09-27T07:15:02.264Z",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ]
+  },
+  {
+    "department": "মানবিক",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "session": "২০২৪-২০২৫",
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন"
+    ],
+    "studentName": "দ্বীপা মন্ডল",
+    "year": "২০২৪-২০২৫",
+    "classRoll": "355",
+    "id": "STU-1790227531109",
+    "updatedAt": "2026-09-25T16:14:17.681Z",
+    "createdAt": "2026-09-24T05:25:31.109Z",
+    "subjectMarks": {},
+    "fourthSubject": "কৃষিশিক্ষা",
+    "regNo": "2113200097"
+  },
+  {
+    "id": "STU-1790227656335",
+    "session": "২০২৪-২০২৫",
+    "department": "মানবিক",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "year": "২০২৪-২০২৫",
+    "createdAt": "2026-09-24T05:27:36.335Z",
+    "subjectMarks": {},
+    "regNo": "2013515074",
+    "classRoll": "357",
+    "updatedAt": "2026-09-25T16:14:17.681Z",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "studentName": "জুঁই মল্লিক",
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন"
+    ]
+  },
+  {
+    "year": "২০২৪-২০২৫",
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন"
+    ],
+    "subjectMarks": {},
+    "id": "STU-1790227713888",
+    "regNo": "201351077",
+    "classRoll": "358",
+    "updatedAt": "2026-09-25T16:14:17.681Z",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "createdAt": "2026-09-24T05:28:33.888Z",
+    "session": "২০২৪-২০২৫",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "studentName": "অন্তি গাইন",
+    "department": "মানবিক"
+  },
+  {
+    "studentName": "পূজা মন্ডল",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "subjectMarks": {},
+    "createdAt": "2026-09-24T05:30:02.325Z",
+    "session": "২০২৪-২০২৫",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "classRoll": "363",
+    "updatedAt": "2026-09-25T16:14:17.681Z",
+    "id": "STU-1790227802325",
+    "department": "মানবিক",
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন"
+    ],
+    "year": "২০২৪-২০২৫",
+    "regNo": "2113200442"
+  },
+  {
+    "id": "STU-1790227872027",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "createdAt": "2026-09-24T05:31:12.027Z",
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন"
+    ],
+    "studentName": "রিক্তা খাতুন",
+    "regNo": "2113200446",
+    "subjectMarks": {},
+    "department": "মানবিক",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "session": "২০২৪-২০২৫",
+    "year": "২০২৪-২০২৫",
+    "classRoll": "364",
+    "updatedAt": "2026-09-25T16:14:17.682Z"
+  },
+  {
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন"
+    ],
+    "createdAt": "2026-09-24T05:32:38.369Z",
+    "studentName": "পারমিতা সরকার",
+    "session": "২০২৪-২০২৫",
+    "regNo": "2113200451",
+    "classRoll": "367",
+    "updatedAt": "2026-09-25T16:14:17.682Z",
+    "department": "মানবিক",
+    "subjectMarks": {},
+    "fourthSubject": "কৃষিশিক্ষা",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "year": "২০২৪-২০২৫",
+    "id": "STU-1790227958369"
+  },
+  {
+    "department": "মানবিক",
+    "updatedAt": "2026-09-25T16:14:17.682Z",
+    "regNo": "2113200455",
+    "classRoll": "369",
+    "subjectMarks": {},
+    "year": "২০২৪-২০২৫",
+    "id": "STU-1790228012518",
+    "studentName": "দিপা মন্ডল",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন"
+    ],
+    "createdAt": "2026-09-24T05:33:32.518Z",
+    "session": "২০২৪-২০২৫",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ]
+  },
+  {
+    "createdAt": "2026-09-24T05:34:26.835Z",
+    "subjectMarks": {},
+    "year": "২০২৪-২০২৫",
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন"
+    ],
+    "session": "২০২৪-২০২৫",
+    "regNo": "2113200459",
+    "department": "মানবিক",
+    "id": "STU-1790228066835",
+    "studentName": "জ্যোতি মন্ডল",
+    "updatedAt": "2026-09-25T16:14:17.682Z",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "classRoll": "370",
+    "fourthSubject": "কৃষিশিক্ষা"
+  },
+  {
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "fourthSubject": "কৃষিশিক্ষা",
+    "subjectMarks": {},
+    "classRoll": "371",
+    "updatedAt": "2026-09-25T16:14:17.682Z",
+    "session": "২০২৪-২০২৫",
+    "studentName": "আকাশ মন্ডল",
+    "id": "STU-1790228143798",
+    "regNo": "2113200439",
+    "createdAt": "2026-09-24T05:35:43.798Z",
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন"
+    ],
+    "year": "২০২৪-২০২৫",
+    "department": "মানবিক"
+  },
+  {
+    "department": "মানবিক",
+    "id": "STU-1790228274442",
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন"
+    ],
+    "session": "২০২৪-২০২৫",
+    "classRoll": "372",
+    "updatedAt": "2026-09-25T16:14:17.682Z",
+    "studentName": "সবুজ বিশ্বাস",
+    "regNo": "2113200456",
+    "subjectMarks": {},
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "createdAt": "2026-09-24T05:37:54.442Z",
+    "year": "২০২৪-২০২৫",
+    "fourthSubject": "কৃষিশিক্ষা"
+  },
+  {
+    "regNo": "2113200457",
+    "subjectMarks": {},
+    "createdAt": "2026-09-24T05:38:30.201Z",
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন"
+    ],
+    "department": "মানবিক",
+    "session": "২০২৪-২০২৫",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "studentName": "শাওন বসাক",
+    "year": "২০২৪-২০২৫",
+    "id": "STU-1790228310201",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "classRoll": "373",
+    "updatedAt": "2026-09-25T16:14:17.682Z"
+  },
+  {
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন"
+    ],
+    "studentName": "সুজয় মন্ডল",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "createdAt": "2026-09-24T05:39:13.694Z",
+    "department": "মানবিক",
+    "year": "২০২৪-২০২৫",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "classRoll": "374",
+    "updatedAt": "2026-09-25T16:14:17.682Z",
+    "session": "২০২৪-২০২৫",
+    "regNo": "2113200458",
+    "subjectMarks": {},
+    "id": "STU-1790228353694"
+  },
+  {
+    "session": "২০২৪-২০২৫",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "createdAt": "2026-09-24T05:40:00.112Z",
+    "year": "২০২৪-২০২৫",
+    "studentName": "সিয়াম শেখ",
+    "regNo": "2113200460",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "department": "মানবিক",
+    "subjectMarks": {},
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন"
+    ],
+    "classRoll": "375",
+    "updatedAt": "2026-09-25T16:14:17.682Z",
+    "id": "STU-1790228400112"
+  },
+  {
+    "classRoll": "376",
+    "updatedAt": "2026-09-25T16:14:17.682Z",
+    "id": "STU-1790228461211",
+    "department": "মানবিক",
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন"
+    ],
+    "studentName": "জিতু ঢালী",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "year": "২০২৪-২০২৫",
+    "session": "২০২৪-২০২৫",
+    "regNo": "3200461",
+    "subjectMarks": {},
+    "createdAt": "2026-09-24T05:41:01.211Z",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ]
+  },
+  {
+    "year": "২০২৪-২০২৫",
+    "groupSubjects": [
+      "ইতিহাস",
+      "পৌরনীতি ও সুশাসন",
+      "সমাজকর্ম"
+    ],
+    "regNo": "2113200423",
+    "id": "STU-1790228553711",
+    "createdAt": "2026-09-24T05:42:33.711Z",
+    "classRoll": "378",
+    "session": "২০২৪-২০২৫",
+    "updatedAt": "2026-09-25T16:14:17.682Z",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "subjectMarks": {},
+    "studentName": "দিপা মন্ডল",
+    "department": "মানবিক",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ]
+  },
+  {
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন"
+    ],
+    "department": "মানবিক",
+    "regNo": "2113199389",
+    "studentName": "রুপম ঢালি",
+    "id": "STU-1790228724114",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "updatedAt": "2026-09-25T16:14:17.682Z",
+    "classRoll": "379",
+    "session": "২০২৪-২০২৫",
+    "createdAt": "2026-09-24T05:45:24.114Z",
+    "year": "২০২৪-২০২৫",
+    "subjectMarks": {},
+    "fourthSubject": "কৃষিশিক্ষা"
+  },
+  {
+    "studentName": "অন্তর মন্ডল",
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন"
+    ],
+    "subjectMarks": {},
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "classRoll": "380",
+    "year": "২০২৪-২০২৫",
+    "session": "২০২৪-২০২৫",
+    "updatedAt": "2026-09-25T16:14:17.682Z",
+    "createdAt": "2026-09-24T05:47:26.568Z",
+    "department": "মানবিক",
+    "regNo": "2113200082",
+    "id": "STU-1790228846568",
+    "fourthSubject": "কৃষিশিক্ষা"
+  },
+  {
+    "createdAt": "2026-09-24T05:48:26.986Z",
+    "department": "মানবিক",
+    "year": "২০২৪-২০২৫",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "regNo": "2113200072",
+    "studentName": "রাখী রায়",
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন"
+    ],
+    "id": "STU-1790228906986",
+    "session": "২০২৪-২০২৫",
+    "subjectMarks": {},
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "classRoll": "382",
+    "updatedAt": "2026-09-25T16:14:17.682Z"
+  },
+  {
+    "id": "STU-1790228973747",
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন"
+    ],
+    "createdAt": "2026-09-24T05:49:33.747Z",
+    "regNo": "2113200445",
+    "session": "২০২৪-২০২৫",
+    "studentName": "সজীব বিশ্বাস",
+    "classRoll": "383",
+    "year": "২০২৪-২০২৫",
+    "updatedAt": "2026-09-25T16:14:17.682Z",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "fourthSubject": "কৃষিশিক্ষা",
+    "department": "মানবিক",
+    "subjectMarks": {}
+  },
+  {
+    "fourthSubject": "কৃষিশিক্ষা",
+    "createdAt": "2026-09-24T05:51:12.641Z",
+    "studentName": "অপু বাড়ই",
+    "department": "মানবিক",
+    "session": "২০২৪-২০২৫",
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন"
+    ],
+    "updatedAt": "2026-09-25T16:14:17.683Z",
+    "subjectMarks": {},
+    "classRoll": "384",
+    "id": "STU-1790229072641",
+    "year": "২০২৪-২০২৫",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "regNo": "2113200031"
+  },
+  {
+    "regNo": "2213484594",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "createdAt": "2026-08-06T03:26:04.267Z",
+    "year": "২০২৫-২০২৬",
+    "groupSubjects": [
+      "পৌরনীতি ও সুশাসন",
+      "সমাজকর্ম",
+      "ভূগোল"
+    ],
+    "subjectMarks": {},
+    "id": "STU-1785986764267",
+    "studentName": "তাথৈ বিশ্বাস",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "session": "২০২৫-২০২৬",
+    "classRoll": "401",
+    "updatedAt": "2026-09-25T16:14:17.673Z",
+    "department": "মানবিক"
+  },
+  {
+    "id": "STU-1786161136175",
+    "updatedAt": "2026-09-25T16:14:17.680Z",
+    "classRoll": "402",
+    "regNo": "2213484150",
+    "studentName": "বৃষ্টি হালদার",
+    "fourthSubject": "গণিত",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "subjectMarks": {},
+    "year": "২০২৫-২০২৬",
+    "groupSubjects": [
+      "পদার্থবিজ্ঞান",
+      "রসায়ন",
+      "জীববিজ্ঞান",
+      "গণিত"
+    ],
+    "department": "বিজ্ঞান",
+    "session": "২০২৫-২০২৬",
+    "createdAt": "2026-08-08T03:52:16.175Z"
+  },
+  {
+    "department": "বিজ্ঞান",
+    "session": "২০২৫-২০২৬",
+    "groupSubjects": [
+      "পদার্থবিজ্ঞান",
+      "রসায়ন",
+      "জীববিজ্ঞান",
+      "গণিত"
+    ],
+    "updatedAt": "2026-09-25T16:14:17.680Z",
+    "year": "২০২৫-২০২৬",
+    "classRoll": "403",
+    "regNo": "2213484149",
+    "id": "STU-1786161186161",
+    "createdAt": "2026-08-08T03:53:06.161Z",
+    "subjectMarks": {},
+    "studentName": "আর্নিকা বাগচি",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "fourthSubject": "গণিত"
+  },
+  {
+    "session": "২০২৫-২০২৬",
+    "fourthSubject": "গণিত",
+    "year": "২০২৫-২০২৬",
+    "updatedAt": "2026-09-25T16:14:17.680Z",
+    "classRoll": "404",
+    "department": "বিজ্ঞান",
+    "regNo": "2213484148",
+    "id": "STU-1786161222994",
+    "studentName": "ঐশি হালদার",
+    "subjectMarks": {},
+    "createdAt": "2026-08-08T03:53:42.994Z",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "groupSubjects": [
+      "পদার্থবিজ্ঞান",
+      "রসায়ন",
+      "জীববিজ্ঞান",
+      "গণিত"
+    ]
+  },
+  {
+    "session": "২০২৫-২০২৬",
+    "id": "STU-1786161255859",
+    "year": "২০২৫-২০২৬",
+    "createdAt": "2026-08-08T03:54:15.859Z",
+    "department": "বিজ্ঞান",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "fourthSubject": "গণিত",
+    "studentName": "অভ্র বসাক",
+    "groupSubjects": [
+      "পদার্থবিজ্ঞান",
+      "রসায়ন",
+      "জীববিজ্ঞান",
+      "গণিত"
+    ],
+    "classRoll": "405",
+    "updatedAt": "2026-09-25T16:14:17.680Z",
+    "regNo": "2213484015",
+    "subjectMarks": {}
+  },
+  {
+    "groupSubjects": [
+      "পদার্থবিজ্ঞান",
+      "রসায়ন",
+      "গণিত",
+      "জীববিজ্ঞান"
+    ],
+    "session": "২০২৫-২০২৬",
+    "studentName": "স্বপ্নীল ঢালী",
+    "regNo": "2213484591",
+    "department": "বিজ্ঞান",
+    "classRoll": "406",
+    "id": "STU-1786161046476",
+    "updatedAt": "2026-09-25T16:14:17.680Z",
+    "year": "২০২৫-২০২৬",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "createdAt": "2026-08-08T03:50:46.476Z",
+    "fourthSubject": "জীববিজ্ঞান",
+    "subjectMarks": {}
+  },
+  {
+    "groupSubjects": [
+      "পদার্থবিজ্ঞান",
+      "রসায়ন",
+      "গণিত",
+      "জীববিজ্ঞান"
+    ],
+    "id": "STU-1786161313959",
+    "studentName": "শুভ্র বিশ্বাস",
+    "year": "২০২৫-২০২৬",
+    "createdAt": "2026-08-08T03:55:13.959Z",
+    "classRoll": "407",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "updatedAt": "2026-09-25T16:14:17.680Z",
+    "session": "২০২৫-২০২৬",
+    "regNo": "2213484592",
+    "subjectMarks": {},
+    "fourthSubject": "জীববিজ্ঞান",
+    "department": "বিজ্ঞান"
+  },
+  {
+    "studentName": "বর্ষণ বিশ্বাস",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "session": "২০২৫-২০২৬",
+    "createdAt": "2026-08-08T03:51:30.078Z",
+    "subjectMarks": {},
+    "id": "STU-1786161090078",
+    "groupSubjects": [
+      "পদার্থবিজ্ঞান",
+      "রসায়ন",
+      "গণিত",
+      "জীববিজ্ঞান"
+    ],
+    "regNo": "2213484593",
+    "year": "২০২৫-২০২৬",
+    "fourthSubject": "জীববিজ্ঞান",
+    "classRoll": "408",
+    "updatedAt": "2026-09-25T16:14:17.680Z",
+    "department": "বিজ্ঞান"
+  },
+  {
+    "createdAt": "2026-08-08T03:55:55.318Z",
+    "year": "২০২৫-২০২৬",
+    "session": "২০২৫-২০২৬",
+    "subjectMarks": {},
+    "fourthSubject": "জীববিজ্ঞান",
+    "department": "বিজ্ঞান",
+    "regNo": "2213484589",
+    "id": "STU-1786161355318",
+    "studentName": "নিলয় বালা",
+    "groupSubjects": [
+      "পদার্থবিজ্ঞান",
+      "রসায়ন",
+      "জীববিজ্ঞান",
+      "গণিত"
+    ],
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "classRoll": "409",
+    "updatedAt": "2026-09-25T16:14:17.680Z"
+  },
+  {
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "id": "STU-1785986801780",
+    "createdAt": "2026-08-06T03:26:41.780Z",
+    "department": "মানবিক",
+    "session": "২০২৫-২০২৬",
+    "groupSubjects": [
+      "পৌরনীতি ও সুশাসন",
+      "ভূগোল",
+      "কৃষিশিক্ষা",
+      "সমাজকর্ম"
+    ],
+    "year": "২০২৫-২০২৬",
+    "studentName": "ক্রান্তি মন্ডল",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "subjectMarks": {},
+    "updatedAt": "2026-09-25T16:14:17.673Z",
+    "regNo": "2213595760",
+    "classRoll": "501"
+  },
+  {
+    "subjectMarks": {},
+    "createdAt": "2026-08-06T03:27:12.759Z",
+    "department": "মানবিক",
+    "year": "২০২৫-২০২৬",
+    "studentName": "অনন্যা বিশ্বাস",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "groupSubjects": [
+      "পৌরনীতি ও সুশাসন",
+      "ভূগোল",
+      "কৃষিশিক্ষা",
+      "সমাজকর্ম"
+    ],
+    "updatedAt": "2026-09-25T16:14:17.673Z",
+    "classRoll": "502",
+    "regNo": "2213484023",
+    "session": "২০২৫-২০২৬",
+    "id": "STU-1785986832759"
+  },
+  {
+    "id": "STU-1785986879088",
+    "createdAt": "2026-08-06T03:27:59.088Z",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "updatedAt": "2026-09-25T16:14:17.673Z",
+    "classRoll": "503",
+    "studentName": "সুস্মিতা সরকার",
+    "department": "মানবিক",
+    "groupSubjects": [
+      "পৌরনীতি ও সুশাসন",
+      "ভূগোল",
+      "কৃষিশিক্ষা",
+      "সমাজকর্ম"
+    ],
+    "year": "২০২৫-২০২৬",
+    "session": "২০২৫-২০২৬",
+    "subjectMarks": {},
+    "regNo": "2213484168",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ]
+  },
+  {
+    "year": "২০২৫-২০২৬",
+    "updatedAt": "2026-09-25T16:14:17.674Z",
+    "subjectMarks": {},
+    "classRoll": "504",
+    "id": "STU-1785986982058",
+    "fourthSubject": "সংস্কৃত",
+    "studentName": "সরযূ মন্ডল",
+    "department": "মানবিক",
+    "createdAt": "2026-08-06T03:29:42.058Z",
+    "session": "২০২৫-২০২৬",
+    "groupSubjects": [
+      "ভূগোল",
+      "অর্থনীতি",
+      "সমাজকর্ম",
+      "সংস্কৃতি"
+    ],
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "regNo": "2213484153"
+  },
+  {
+    "createdAt": "2026-08-06T03:30:39.764Z",
+    "regNo": "2213595793",
+    "studentName": "তৃষ্ণা সরকার",
+    "groupSubjects": [
+      "ভূগোল",
+      "পৌরনীতি ও সুশাসন",
+      "সমাজকর্ম",
+      "কৃষিশিক্ষা"
+    ],
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "id": "STU-1785987039764",
+    "department": "মানবিক",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "subjectMarks": {},
+    "session": "২০২৫-২০২৬",
+    "year": "২০২৫-২০২৬",
+    "classRoll": "505",
+    "updatedAt": "2026-09-25T16:14:17.674Z"
+  },
+  {
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "session": "২০২৫-২০২৬",
+    "classRoll": "506",
+    "studentName": "শ্রাবন্তী মন্ডল",
+    "updatedAt": "2026-09-25T16:14:17.674Z",
+    "id": "STU-1785987077741",
+    "department": "মানবিক",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "groupSubjects": [
+      "পৌরনীতি ও সুশাসন",
+      "সমাজকর্ম",
+      "ভূগোল",
+      "কৃষিশিক্ষা"
+    ],
+    "subjectMarks": {},
+    "createdAt": "2026-08-06T03:31:17.741Z",
+    "year": "২০২৫-২০২৬",
+    "regNo": "2213484159"
+  },
+  {
+    "year": "২০২৫-২০২৬",
+    "createdAt": "2026-08-06T03:31:57.039Z",
+    "regNo": "2213484888",
+    "groupSubjects": [
+      "পৌরনীতি ও সুশাসন",
+      "কৃষিশিক্ষা",
+      "সমাজকর্ম",
+      "ভূগোল"
+    ],
+    "department": "মানবিক",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "subjectMarks": {},
+    "id": "STU-1785987117039",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "session": "২০২৫-২০২৬",
+    "classRoll": "507",
+    "studentName": "পিউ মন্ডল",
+    "updatedAt": "2026-09-25T16:14:17.674Z"
+  },
+  {
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "fourthSubject": "কৃষিশিক্ষা",
+    "createdAt": "2026-08-06T03:32:36.752Z",
+    "session": "২০২৫-২০২৬",
+    "studentName": "প্রিয়াজ্ঞনা বিশ্বাস",
+    "department": "মানবিক",
+    "subjectMarks": {},
+    "updatedAt": "2026-09-25T16:14:17.674Z",
+    "id": "STU-1785987156752",
+    "classRoll": "508",
+    "regNo": "2213532825",
+    "groupSubjects": [
+      "পৌরনীতি ও সুশাসন",
+      "কৃষিশিক্ষা",
+      "সমাজকর্ম",
+      "ভূগোল"
+    ],
+    "year": "২০২৫-২০২৬"
+  },
+  {
+    "studentName": "পায়েল মন্ডল",
+    "regNo": "2213595792",
+    "department": "মানবিক",
+    "fourthSubject": "সংস্কৃত",
+    "subjectMarks": {},
+    "year": "২০২৫-২০২৬",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "session": "২০২৫-২০২৬",
+    "updatedAt": "2026-09-25T16:14:17.672Z",
+    "classRoll": "509",
+    "createdAt": "2026-08-06T03:20:12.090Z",
+    "id": "STU-1785986412090",
+    "groupSubjects": [
+      "পৌরনীতি ও সুশাসন",
+      "সমাজকর্ম",
+      "ভূগোল",
+      "সংস্কৃতি"
+    ]
+  },
+  {
+    "subjectMarks": {},
+    "id": "STU-1785987834589",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "session": "২০২৫-২০২৬",
+    "studentName": "অর্পিতা বাকচী",
+    "updatedAt": "2026-09-25T16:14:17.674Z",
+    "classRoll": "510",
+    "year": "২০২৫-২০২৬",
+    "createdAt": "2026-08-06T03:43:54.589Z",
+    "department": "মানবিক",
+    "regNo": "2213484155",
+    "groupSubjects": [
+      "পৌরনীতি ও সুশাসন",
+      "ভূগোল",
+      "সমাজকর্ম",
+      "কৃষিশিক্ষা"
+    ],
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ]
+  },
+  {
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "studentName": "সীমা গাইন",
+    "id": "STU-1786115320673",
+    "session": "২০২৫-২০২৬",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "updatedAt": "2026-09-25T16:14:17.677Z",
+    "year": "২০২৫-২০২৬",
+    "classRoll": "511",
+    "subjectMarks": {},
+    "createdAt": "2026-08-07T15:08:40.673Z",
+    "groupSubjects": [
+      "পৌরনীতি ও সুশাসন",
+      "সমাজকর্ম",
+      "ভূগোল",
+      "কৃষিশিক্ষা"
+    ],
+    "department": "মানবিক",
+    "regNo": "2213484626"
+  },
+  {
+    "year": "২০২৫-২০২৬",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "id": "STU-1785986471730",
+    "department": "মানবিক",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "createdAt": "2026-08-06T03:21:11.730Z",
+    "updatedAt": "2026-09-25T16:14:17.672Z",
+    "classRoll": "512",
+    "subjectMarks": {},
+    "studentName": "সাইদয়া খাতুন",
+    "regNo": "2213484891",
+    "session": "২০২৫-২০২৬",
+    "groupSubjects": [
+      "পৌরনীতি ও সুশাসন",
+      "সমাজকর্ম",
+      "ভূগোল",
+      "কৃষিশিক্ষা"
+    ]
+  },
+  {
+    "id": "STU-1786115600135",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "createdAt": "2026-08-07T15:13:20.135Z",
+    "subjectMarks": {},
+    "year": "২০২৫-২০২৬",
+    "session": "২০২৫-২০২৬",
+    "groupSubjects": [
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন",
+      "ভূগোল",
+      "কৃষিশিক্ষা"
+    ],
+    "classRoll": "513",
+    "department": "মানবিক",
+    "updatedAt": "2026-09-25T16:14:17.677Z",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "regNo": "2213484166",
+    "studentName": "মন্দিরা মন্ডল"
+  },
+  {
+    "subjectMarks": {},
+    "studentName": "সমাপ্তি মন্ডল",
+    "year": "২০২৫-২০২৬",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "classRoll": "514",
+    "updatedAt": "2026-09-25T16:14:17.677Z",
+    "id": "STU-1786117015317",
+    "department": "মানবিক",
+    "createdAt": "2026-08-07T15:36:55.317Z",
+    "groupSubjects": [
+      "পৌরনীতি ও সুশাসন",
+      "সমাজকর্ম",
+      "ভূগোল",
+      "কৃষিশিক্ষা"
+    ],
+    "regNo": "2213484644",
+    "session": "২০২৫-২০২৬",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ]
+  },
+  {
+    "regNo": "2213484151",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন",
+      "কৃষিশিক্ষা"
+    ],
+    "updatedAt": "2026-09-25T16:14:17.678Z",
+    "classRoll": "515",
+    "session": "২০২৫-২০২৬",
+    "subjectMarks": {},
+    "id": "STU-1786156848304",
+    "department": "মানবিক",
+    "studentName": "ইসানী সরকার",
+    "createdAt": "2026-08-08T02:40:48.304Z",
+    "year": "২০২৫-২০২৬",
+    "fourthSubject": "কৃষিশিক্ষা"
+  },
+  {
+    "groupSubjects": [
+      "পৌরনীতি ও সুশাসন",
+      "সমাজকর্ম",
+      "ভূগোল",
+      "কৃষিশিক্ষা"
+    ],
+    "studentName": "রিমি বৈরাগী",
+    "updatedAt": "2026-09-25T16:14:17.672Z",
+    "id": "STU-1785986519548",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "classRoll": "516",
+    "subjectMarks": {},
+    "session": "২০২৫-২০২৬",
+    "createdAt": "2026-08-06T03:21:59.548Z",
+    "department": "মানবিক",
+    "regNo": "2213482745",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "year": "২০২৫-২০২৬"
+  },
+  {
+    "id": "STU-1786010949437",
+    "createdAt": "2026-08-06T10:09:09.437Z",
+    "groupSubjects": [
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন",
+      "ভূগোল",
+      "কৃষিশিক্ষা"
+    ],
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "subjectMarks": {},
+    "year": "২০২৫-২০২৬",
+    "department": "মানবিক",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "studentName": "ঐশি খাতুন",
+    "regNo": "2213484899",
+    "updatedAt": "2026-09-25T16:14:17.674Z",
+    "classRoll": "518",
+    "session": "২০২৫-২০২৬"
+  },
+  {
+    "studentName": "দৃষ্টি মন্ডল",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "classRoll": "519",
+    "year": "২০২৫-২০২৬",
+    "regNo": "2213484627",
+    "updatedAt": "2026-09-25T16:14:17.674Z",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "যুক্তিবিদ্যা",
+      "কৃষিশিক্ষা"
+    ],
+    "department": "মানবিক",
+    "createdAt": "2026-08-06T10:09:55.776Z",
+    "session": "২০২৫-২০২৬",
+    "id": "STU-1786010995776",
+    "subjectMarks": {}
+  },
+  {
+    "groupSubjects": [
+      "পৌরনীতি ও সুশাসন",
+      "ভূগোল",
+      "সমাজকর্ম",
+      "কৃষিশিক্ষা"
+    ],
+    "session": "২০২৫-২০২৬",
+    "createdAt": "2026-08-06T10:10:35.032Z",
+    "studentName": "নদী বালা",
+    "regNo": "2213484169",
+    "year": "২০২৫-২০২৬",
+    "department": "মানবিক",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "fourthSubject": "কৃষিশিক্ষা",
+    "subjectMarks": {},
+    "id": "STU-1786011035032",
+    "classRoll": "520",
+    "updatedAt": "2026-09-25T16:14:17.677Z"
+  },
+  {
+    "fourthSubject": "কৃষিশিক্ষা",
+    "studentName": "রিমা বশাক",
+    "subjectMarks": {},
+    "id": "STU-1786011109627",
+    "classRoll": "521",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "updatedAt": "2026-09-25T16:14:17.677Z",
+    "session": "২০২৫-২০২৬",
+    "createdAt": "2026-08-06T10:11:49.627Z",
+    "department": "মানবিক",
+    "groupSubjects": [
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন",
+      "ভূগোল",
+      "কৃষিশিক্ষা"
+    ],
+    "year": "২০২৫-২০২৬",
+    "regNo": "2013514388"
+  },
+  {
+    "createdAt": "2026-08-06T10:12:50.212Z",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "fourthSubject": "কৃষিশিক্ষা",
+    "id": "STU-1786011170212",
+    "regNo": "2213484596",
+    "studentName": "শুকলা জোদ্দার",
+    "year": "২০২৫-২০২৬",
+    "department": "মানবিক",
+    "session": "২০২৫-২০২৬",
+    "updatedAt": "2026-09-25T16:14:17.677Z",
+    "subjectMarks": {},
+    "classRoll": "522",
+    "groupSubjects": [
+      "সমাজকর্ম",
+      "ভূগোল",
+      "পৌরনীতি ও সুশাসন",
+      "কৃষিশিক্ষা"
+    ]
+  },
+  {
+    "createdAt": "2026-08-08T02:50:29.247Z",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "regNo": "2213484885",
+    "id": "STU-1786157429247",
+    "studentName": "সাথী কবিরাজ",
+    "groupSubjects": [
+      "ভূগোল",
+      "পৌরনীতি ও সুশাসন",
+      "সমাজকর্ম",
+      "কৃষিশিক্ষা"
+    ],
+    "department": "মানবিক",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "updatedAt": "2026-09-25T16:14:17.678Z",
+    "classRoll": "523",
+    "session": "২০২৫-২০২৬",
+    "subjectMarks": {},
+    "year": "২০২৫-২০২৬"
+  },
+  {
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "regNo": "2213484894",
+    "updatedAt": "2026-09-25T16:14:17.678Z",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "classRoll": "524",
+    "studentName": "লাবনী ঢালী",
+    "subjectMarks": {},
+    "session": "২০২৫-২০২৬",
+    "department": "মানবিক",
+    "id": "STU-1786157481895",
+    "year": "২০২৫-২০২৬",
+    "createdAt": "2026-08-08T02:51:21.895Z",
+    "groupSubjects": [
+      "ভূগোল",
+      "পৌরনীতি ও সুশাসন",
+      "সমাজকর্ম",
+      "কৃষিশিক্ষা"
+    ]
+  },
+  {
+    "updatedAt": "2026-09-25T16:14:17.678Z",
+    "classRoll": "525",
+    "department": "মানবিক",
+    "id": "STU-1786157524776",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "studentName": "হিয়া মল্লিক",
+    "session": "২০২৫-২০২৬",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "groupSubjects": [
+      "পৌরনীতি ও সুশাসন",
+      "সমাজকর্ম",
+      "ভূগোল",
+      "কৃষিশিক্ষা"
+    ],
+    "subjectMarks": {},
+    "year": "২০২৫-২০২৬",
+    "regNo": "2213484895",
+    "createdAt": "2026-08-08T02:52:04.776Z"
+  },
+  {
+    "updatedAt": "2026-09-25T16:14:17.678Z",
+    "classRoll": "526",
+    "studentName": "অথৈ সরকার",
+    "department": "মানবিক",
+    "groupSubjects": [
+      "পৌরনীতি ও সুশাসন",
+      "ভূগোল",
+      "ইতিহাস",
+      "কৃষিশিক্ষা"
+    ],
+    "subjectMarks": {},
+    "id": "STU-1786157570786",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "regNo": "2213484026",
+    "year": "২০২৫-২০২৬",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "session": "২০২৫-২০২৬",
+    "createdAt": "2026-08-08T02:52:50.786Z"
+  },
+  {
+    "regNo": "2213484905",
+    "year": "২০২৫-২০২৬",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "subjectMarks": {},
+    "studentName": "মেঘলা রায়",
+    "session": "২০২৫-২০২৬",
+    "department": "মানবিক",
+    "createdAt": "2026-08-08T02:54:27.140Z",
+    "groupSubjects": [
+      "ভূগোল",
+      "পৌরনীতি ও সুশাসন",
+      "সমাজকর্ম",
+      "কৃষিশিক্ষা"
+    ],
+    "classRoll": "527",
+    "id": "STU-1786157667140",
+    "updatedAt": "2026-09-25T16:14:17.678Z",
+    "fourthSubject": "কৃষিশিক্ষা"
+  },
+  {
+    "studentName": "জয়া ঢালী",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "subjectMarks": {},
+    "session": "২০২৫-২০২৬",
+    "department": "মানবিক",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "createdAt": "2026-08-08T02:55:01.702Z",
+    "regNo": "2213484886",
+    "updatedAt": "2026-09-25T16:14:17.678Z",
+    "classRoll": "528",
+    "groupSubjects": [
+      "পৌরনীতি ও সুশাসন",
+      "ভূগোল",
+      "সমাজকর্ম",
+      "কৃষিশিক্ষা"
+    ],
+    "id": "STU-1786157701702",
+    "year": "২০২৫-২০২৬"
+  },
+  {
+    "updatedAt": "2026-09-25T16:14:17.678Z",
+    "id": "STU-1786159257830",
+    "groupSubjects": [
+      "পৌরনীতি ও সুশাসন",
+      "সমাজকর্ম",
+      "ভূগোল",
+      "সংস্কৃতি"
+    ],
+    "classRoll": "529",
+    "studentName": "পলি জোদ্দার",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "regNo": "2213484590",
+    "subjectMarks": {},
+    "department": "মানবিক",
+    "year": "২০২৫-২০২৬",
+    "fourthSubject": "সংস্কৃত",
+    "createdAt": "2026-08-08T03:20:57.830Z",
+    "session": "২০২৫-২০২৬"
+  },
+  {
+    "createdAt": "2026-08-08T03:22:11.240Z",
+    "id": "STU-1786159331240",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "regNo": "2213484170",
+    "groupSubjects": [
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন",
+      "ভূগোল",
+      "কৃষিশিক্ষা"
+    ],
+    "subjectMarks": {},
+    "session": "২০২৫-২০২৬",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "year": "২০২৫-২০২৬",
+    "department": "মানবিক",
+    "studentName": "অর্পিতা বসাক",
+    "updatedAt": "2026-09-25T16:14:17.678Z",
+    "classRoll": "530"
+  },
+  {
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "subjectMarks": {},
+    "session": "২০২৫-২০২৬",
+    "classRoll": "531",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "updatedAt": "2026-09-25T16:14:17.678Z",
+    "id": "STU-1786159373001",
+    "studentName": "দিয়া মন্ডল",
+    "department": "মানবিক",
+    "createdAt": "2026-08-08T03:22:53.001Z",
+    "year": "২০২৫-২০২৬",
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন",
+      "কৃষিশিক্ষা"
+    ],
+    "regNo": "2213484890"
+  },
+  {
+    "createdAt": "2026-08-08T03:24:11.068Z",
+    "groupSubjects": [
+      "সমাজকর্ম",
+      "ভূগোল",
+      "পৌরনীতি ও সুশাসন",
+      "কৃষিশিক্ষা"
+    ],
+    "year": "২০২৫-২০২৬",
+    "subjectMarks": {},
+    "session": "২০২৫-২০২৬",
+    "department": "মানবিক",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "id": "STU-1786159451068",
+    "studentName": "পুরণজয় ঢালী",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "classRoll": "532",
+    "regNo": "2113200036",
+    "updatedAt": "2026-09-25T16:14:17.678Z"
+  },
+  {
+    "subjectMarks": {},
+    "session": "২০২৫-২০২৬",
+    "department": "মানবিক",
+    "year": "২০২৫-২০২৬",
+    "createdAt": "2026-08-08T03:25:23.318Z",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "id": "STU-1786159523318",
+    "studentName": "তুষার বিশ্বাস",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "groupSubjects": [
+      "পৌরনীতি ও সুশাসন",
+      "ভূগোল",
+      "ইতিহাস",
+      "কৃষিশিক্ষা"
+    ],
+    "classRoll": "533",
+    "updatedAt": "2026-09-25T16:14:17.678Z",
+    "regNo": "2213489637"
+  },
+  {
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "regNo": "2213489656",
+    "studentName": "রাজ জুনায়েদ",
+    "classRoll": "534",
+    "updatedAt": "2026-09-25T16:14:17.678Z",
+    "id": "STU-1786159573751",
+    "subjectMarks": {},
+    "year": "২০২৫-২০২৬",
+    "groupSubjects": [
+      "পৌরনীতি ও সুশাসন",
+      "সমাজকর্ম",
+      "ভূগোল",
+      "কৃষিশিক্ষা"
+    ],
+    "session": "২০২৫-২০২৬",
+    "createdAt": "2026-08-08T03:26:13.751Z",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "department": "মানবিক"
+  },
+  {
+    "subjectMarks": {},
+    "updatedAt": "2026-09-25T16:14:17.678Z",
+    "classRoll": "535",
+    "regNo": "2213484037",
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন",
+      "কৃষিশিক্ষা"
+    ],
+    "department": "মানবিক",
+    "id": "STU-1786159623225",
+    "createdAt": "2026-08-08T03:27:03.225Z",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "studentName": "নিলয় মন্ডল",
+    "year": "২০২৫-২০২৬",
+    "session": "২০২৫-২০২৬"
+  },
+  {
+    "department": "মানবিক",
+    "id": "STU-1786159671810",
+    "groupSubjects": [
+      "পৌরনীতি ও সুশাসন",
+      "ভূগোল",
+      "সমাজকর্ম",
+      "কৃষিশিক্ষা"
+    ],
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "createdAt": "2026-08-08T03:27:51.810Z",
+    "studentName": "মো: জুয়েল রানা",
+    "session": "২০২৫-২০২৬",
+    "year": "২০২৫-২০২৬",
+    "subjectMarks": {},
+    "updatedAt": "2026-09-25T16:14:17.678Z",
+    "classRoll": "536",
+    "regNo": "2213484896",
+    "fourthSubject": "কৃষিশিক্ষা"
+  },
+  {
+    "createdAt": "2026-08-08T03:28:42.132Z",
+    "groupSubjects": [
+      "পৌরনীতি ও সুশাসন",
+      "সমাজকর্ম",
+      "ভূগোল",
+      "কৃষিশিক্ষা"
+    ],
+    "department": "মানবিক",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "classRoll": "537",
+    "year": "২০২৫-২০২৬",
+    "updatedAt": "2026-09-25T16:14:17.678Z",
+    "session": "২০২৫-২০২৬",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "subjectMarks": {},
+    "studentName": "মো: তায়ের আলী মোল্লা",
+    "regNo": "2213484902",
+    "id": "STU-1786159722132"
+  },
+  {
+    "year": "২০২৫-২০২৬",
+    "subjectMarks": {},
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন",
+      "কৃষিশিক্ষা"
+    ],
+    "id": "STU-1786159777949",
+    "updatedAt": "2026-09-25T16:14:17.679Z",
+    "classRoll": "538",
+    "createdAt": "2026-08-08T03:29:37.949Z",
+    "studentName": "শিবদাস মন্ডল",
+    "session": "২০২৫-২০২৬",
+    "regNo": "2213484901",
+    "department": "মানবিক",
+    "fourthSubject": "কৃষিশিক্ষা"
+  },
+  {
+    "updatedAt": "2026-09-25T16:14:17.679Z",
+    "department": "মানবিক",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "classRoll": "539",
+    "studentName": "গোপাল রায়",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "session": "২০২৫-২০২৬",
+    "regNo": "2213484909",
+    "subjectMarks": {},
+    "year": "২০২৫-২০২৬",
+    "groupSubjects": [
+      "পৌরনীতি ও সুশাসন",
+      "ভূগোল",
+      "সমাজকর্ম",
+      "কৃষিশিক্ষা"
+    ],
+    "createdAt": "2026-08-08T03:30:22.095Z",
+    "id": "STU-1786159822095"
+  },
+  {
+    "createdAt": "2026-08-08T03:30:55.632Z",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "regNo": "2213484606",
+    "year": "২০২৫-২০২৬",
+    "id": "STU-1786159855632",
+    "subjectMarks": {},
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন",
+      "কৃষিশিক্ষা"
+    ],
+    "department": "মানবিক",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "studentName": "বাপন সরকার",
+    "session": "২০২৫-২০২৬",
+    "updatedAt": "2026-09-25T16:14:17.679Z",
+    "classRoll": "540"
+  },
+  {
+    "studentName": "জয় বালা",
+    "session": "২০২৫-২০২৬",
+    "updatedAt": "2026-09-25T16:14:17.679Z",
+    "classRoll": "541",
+    "subjectMarks": {},
+    "fourthSubject": "কৃষিশিক্ষা",
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন",
+      "কৃষিশিক্ষা"
+    ],
+    "regNo": "2213484605",
+    "id": "STU-1786159894361",
+    "department": "মানবিক",
+    "createdAt": "2026-08-08T03:31:34.361Z",
+    "year": "২০২৫-২০২৬",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ]
+  },
+  {
+    "regNo": "2213484588",
+    "classRoll": "542",
+    "updatedAt": "2026-09-25T16:14:17.679Z",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "fourthSubject": "কৃষিশিক্ষা",
+    "studentName": "দূর্জয় বৈরাগী",
+    "session": "২০২৫-২০২৬",
+    "year": "২০২৫-২০২৬",
+    "groupSubjects": [
+      "ভূগোল",
+      "সমাজকর্ম",
+      "পৌরনীতি ও সুশাসন",
+      "কৃষিশিক্ষা"
+    ],
+    "subjectMarks": {},
+    "createdAt": "2026-08-08T03:32:06.858Z",
+    "id": "STU-1786159926858",
+    "department": "মানবিক"
+  },
+  {
+    "year": "২০২৫-২০২৬",
+    "groupSubjects": [
+      "পৌরনীতি ও সুশাসন",
+      "ভূগোল",
+      "সমাজকর্ম",
+      "কৃষিশিক্ষা"
+    ],
+    "session": "২০২৫-২০২৬",
+    "studentName": "শাওন মন্ডল",
+    "id": "STU-1786160001268",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "createdAt": "2026-08-08T03:33:21.268Z",
+    "subjectMarks": {},
+    "department": "মানবিক",
+    "regNo": "2213595768",
+    "classRoll": "543",
+    "updatedAt": "2026-09-25T16:14:17.679Z",
+    "fourthSubject": "কৃষিশিক্ষা"
+  },
+  {
+    "department": "মানবিক",
+    "createdAt": "2026-08-08T03:34:59.055Z",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "subjectMarks": {},
+    "id": "STU-1786160099055",
+    "year": "২০২৫-২০২৬",
+    "session": "২০২৫-২০২৬",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "groupSubjects": [
+      "পৌরনীতি ও সুশাসন",
+      "ভূগোল",
+      "সমাজকর্ম",
+      "কৃষিশিক্ষা"
+    ],
+    "updatedAt": "2026-09-25T16:14:17.679Z",
+    "regNo": "2213484020",
+    "classRoll": "544",
+    "studentName": "মানস বিশ্বাস"
+  },
+  {
+    "department": "মানবিক",
+    "updatedAt": "2026-09-25T16:14:17.679Z",
+    "studentName": "মেঘনাদ বিশ্বাস",
+    "classRoll": "545",
+    "groupSubjects": [
+      "সমাজকর্ম",
+      "ভূগোল",
+      "পৌরনীতি ও সুশাসন",
+      "কৃষিশিক্ষা"
+    ],
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "subjectMarks": {},
+    "fourthSubject": "কৃষিশিক্ষা",
+    "createdAt": "2026-08-08T03:35:41.273Z",
+    "id": "STU-1786160141273",
+    "year": "২০২৫-২০২৬",
+    "regNo": "2213484614",
+    "session": "২০২৫-২০২৬"
+  },
+  {
+    "year": "২০২৫-২০২৬",
+    "createdAt": "2026-08-08T03:37:01.827Z",
+    "studentName": "শ্রাবন বৈরাগী",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "id": "STU-1786160221827",
+    "regNo": "2213484599",
+    "department": "মানবিক",
+    "session": "২০২৫-২০২৬",
+    "updatedAt": "2026-09-25T16:14:17.679Z",
+    "subjectMarks": {},
+    "classRoll": "546",
+    "groupSubjects": [
+      "ভূগোল",
+      "পৌরনীতি ও সুশাসন",
+      "সমাজকর্ম",
+      "কৃষিশিক্ষা"
+    ]
+  },
+  {
+    "session": "২০২৫-২০২৬",
+    "studentName": "বিভাষ মহলদার",
+    "year": "২০২৫-২০২৬",
+    "groupSubjects": [
+      "সমাজকর্ম",
+      "ভূগোল",
+      "পৌরনীতি ও সুশাসন",
+      "কৃষিশিক্ষা"
+    ],
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "subjectMarks": {},
+    "createdAt": "2026-08-08T03:37:36.940Z",
+    "updatedAt": "2026-09-25T16:14:17.679Z",
+    "classRoll": "547",
+    "id": "STU-1786160256940",
+    "regNo": "2213484042",
+    "department": "মানবিক",
+    "fourthSubject": "কৃষিশিক্ষা"
+  },
+  {
+    "regNo": "2213484030",
+    "session": "২০২৫-২০২৬",
+    "classRoll": "548",
+    "groupSubjects": [
+      "ভূগোল",
+      "পৌরনীতি ও সুশাসন",
+      "সমাজকর্ম",
+      "কৃষিশিক্ষা"
+    ],
+    "subjectMarks": {},
+    "updatedAt": "2026-09-25T16:14:17.679Z",
+    "department": "মানবিক",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "studentName": "সৈকত মল্লিক",
+    "year": "২০২৫-২০২৬",
+    "createdAt": "2026-08-08T03:38:17.093Z",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "id": "STU-1786160297093"
+  },
+  {
+    "studentName": "প্রিতম মল্লিক",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "session": "২০২৫-২০২৬",
+    "subjectMarks": {},
+    "year": "২০২৫-২০২৬",
+    "createdAt": "2026-08-08T03:38:52.038Z",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "classRoll": "549",
+    "groupSubjects": [
+      "পৌরনীতি ও সুশাসন",
+      "ভূগোল",
+      "সমাজকর্ম",
+      "কৃষিশিক্ষা"
+    ],
+    "updatedAt": "2026-09-25T16:14:17.679Z",
+    "regNo": "2113199401",
+    "department": "মানবিক",
+    "id": "STU-1786160332038"
+  },
+  {
+    "classRoll": "550",
+    "updatedAt": "2026-09-25T16:14:17.679Z",
+    "studentName": "বাধন হালদার",
+    "subjectMarks": {},
+    "session": "২০২৫-২০২৬",
+    "year": "২০২৫-২০২৬",
+    "groupSubjects": [
+      "সমাজকর্ম",
+      "ইতিহাস",
+      "পৌরনীতি ও সুশাসন",
+      "কৃষিশিক্ষা"
+    ],
+    "department": "মানবিক",
+    "id": "STU-1786160361567",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "regNo": "2213484027",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "createdAt": "2026-08-08T03:39:21.567Z"
+  },
+  {
+    "session": "২০২৫-২০২৬",
+    "year": "২০২৫-২০২৬",
+    "studentName": "সূর্য বাড়ই",
+    "groupSubjects": [
+      "ভূগোল",
+      "পৌরনীতি ও সুশাসন",
+      "সমাজকর্ম",
+      "সংস্কৃতি"
+    ],
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "createdAt": "2026-08-08T03:40:04.832Z",
+    "subjectMarks": {},
+    "updatedAt": "2026-09-25T16:14:17.679Z",
+    "classRoll": "551",
+    "id": "STU-1786160404832",
+    "regNo": "2213484612",
+    "department": "মানবিক",
+    "fourthSubject": "সংস্কৃত"
+  },
+  {
+    "regNo": "2213484907",
+    "year": "২০২৫-২০২৬",
+    "department": "মানবিক",
+    "studentName": "প্রান্ত মন্ডল",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "createdAt": "2026-08-08T03:41:49.140Z",
+    "groupSubjects": [
+      "পৌরনীতি ও সুশাসন",
+      "ইতিহাস",
+      "ভূগোল",
+      "কৃষিশিক্ষা"
+    ],
+    "id": "STU-1786160509140",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "updatedAt": "2026-09-25T16:14:17.679Z",
+    "classRoll": "553",
+    "subjectMarks": {},
+    "session": "২০২৫-২০২৬"
+  },
+  {
+    "regNo": "2213484610",
+    "updatedAt": "2026-09-25T16:14:17.679Z",
+    "classRoll": "554",
+    "groupSubjects": [
+      "ভূগোল",
+      "পৌরনীতি ও সুশাসন",
+      "সমাজকর্ম",
+      "কৃষিশিক্ষা"
+    ],
+    "studentName": "অয়ন মন্ডল",
+    "department": "মানবিক",
+    "year": "২০২৫-২০২৬",
+    "id": "STU-1786160552637",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "subjectMarks": {},
+    "createdAt": "2026-08-08T03:42:32.637Z",
+    "session": "২০২৫-২০২৬",
+    "fourthSubject": "কৃষিশিক্ষা"
+  },
+  {
+    "year": "২০২৫-২০২৬",
+    "subjectMarks": {},
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "fourthSubject": "কৃষিশিক্ষা",
+    "id": "STU-1786160595119",
+    "classRoll": "555",
+    "studentName": "অভিক বৈরাগী",
+    "updatedAt": "2026-09-25T16:14:17.680Z",
+    "department": "মানবিক",
+    "regNo": "2213484603",
+    "groupSubjects": [
+      "ভূগোল",
+      "পৌরনীতি ও সুশাসন",
+      "সমাজকর্ম",
+      "কৃষিশিক্ষা"
+    ],
+    "createdAt": "2026-08-08T03:43:15.119Z",
+    "session": "২০২৫-২০২৬"
+  },
+  {
+    "department": "মানবিক",
+    "id": "STU-1786160707258",
+    "createdAt": "2026-08-08T03:45:07.258Z",
+    "groupSubjects": [
+      "সমাজকর্ম",
+      "ভূগোল",
+      "পৌরনীতি ও সুশাসন",
+      "কৃষিশিক্ষা"
+    ],
+    "year": "২০২৫-২০২৬",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "fourthSubject": "কৃষিশিক্ষা",
+    "subjectMarks": {},
+    "regNo": "2213484017",
+    "studentName": "অয়ন মন্ডল",
+    "updatedAt": "2026-09-25T16:14:17.680Z",
+    "classRoll": "556",
+    "session": "২০২৫-২০২৬"
+  },
+  {
+    "fourthSubject": "কৃষিশিক্ষা",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "regNo": "2213595782",
+    "department": "মানবিক",
+    "classRoll": "557",
+    "updatedAt": "2026-09-25T16:14:17.680Z",
+    "subjectMarks": {},
+    "id": "STU-1786160767540",
+    "createdAt": "2026-08-08T03:46:07.540Z",
+    "session": "২০২৫-২০২৬",
+    "groupSubjects": [
+      "পৌরনীতি ও সুশাসন",
+      "ভূগোল",
+      "সমাজকর্ম",
+      "কৃষিশিক্ষা"
+    ],
+    "studentName": "রাজত মন্ডল",
+    "year": "২০২৫-২০২৬"
+  },
+  {
+    "fourthSubject": "কৃষিশিক্ষা",
+    "id": "STU-1786160800988",
+    "department": "মানবিক",
+    "regNo": "2213484635",
+    "createdAt": "2026-08-08T03:46:40.988Z",
+    "year": "২০২৫-২০২৬",
+    "classRoll": "558",
+    "updatedAt": "2026-09-25T16:14:17.680Z",
+    "session": "২০২৫-২০২৬",
+    "groupSubjects": [
+      "সমাজকর্ম",
+      "ভূগোল",
+      "পৌরনীতি ও সুশাসন",
+      "কৃষিশিক্ষা"
+    ],
+    "subjectMarks": {},
+    "studentName": "তৃষা মল্লিক",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ]
+  },
+  {
+    "session": "২০২৫-২০২৬",
+    "classRoll": "561",
+    "updatedAt": "2026-09-25T16:14:17.680Z",
+    "groupSubjects": [
+      "পৌরনীতি ও সুশাসন",
+      "সমাজকর্ম",
+      "ভূগোল",
+      "কৃষিশিক্ষা"
+    ],
+    "regNo": "2113199388",
+    "subjectMarks": {},
+    "fourthSubject": "কৃষিশিক্ষা",
+    "year": "২০২৫-২০২৬",
+    "studentName": "কাপিল মন্ডল",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "id": "STU-1786160928609",
+    "createdAt": "2026-08-08T03:48:48.609Z",
+    "department": "মানবিক"
+  },
+  {
+    "subjectMarks": {},
+    "session": "২০২৫-২০২৬",
+    "studentName": "জ্যোতি বিশ্বাস",
+    "id": "STU-1785986171665",
+    "groupSubjects": [
+      "হিসাববিজ্ঞান",
+      "ব্যবসায় সংগঠন ও ব্যবস্থাপনা",
+      "উৎপাদন ব্যবস্থাপনা ও বিপণন",
+      "কৃষিশিক্ষা"
+    ],
+    "createdAt": "2026-08-06T03:16:11.665Z",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "regNo": "2213497242",
+    "classRoll": "601",
+    "department": "ব্যবসায় শিক্ষা",
+    "updatedAt": "2026-09-25T16:14:17.670Z",
+    "year": "২০২৫-২০২৬",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ]
+  },
+  {
+    "subjectMarks": {},
+    "studentName": "সাব্বির হোসেন নাঈম",
+    "year": "২০২৫-২০২৬",
+    "compulsorySubjects": [
+      "বাংলা",
+      "ইংরেজি",
+      "তথ্য ও যোগাযোগ প্রযুক্তি"
+    ],
+    "groupSubjects": [
+      "হিসাববিজ্ঞান",
+      "ব্যবসায় সংগঠন ও ব্যবস্থাপনা",
+      "উৎপাদন ব্যবস্থাপনা ও বিপণন",
+      "কৃষিশিক্ষা"
+    ],
+    "session": "২০২৫-২০২৬",
+    "createdAt": "2026-08-06T03:17:21.876Z",
+    "fourthSubject": "কৃষিশিক্ষা",
+    "classRoll": "602",
+    "regNo": "2213485785",
+    "updatedAt": "2026-09-25T16:14:17.672Z",
+    "department": "ব্যবসায় শিক্ষা",
+    "id": "STU-1785986241876"
+  }
+]

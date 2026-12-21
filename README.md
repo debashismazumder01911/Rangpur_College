@@ -1,11 +1,18 @@
-<div align="center">
+# Rangpur-College-
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+রংপুর কলেজ - উচ্চ মাধ্যমিক পরীক্ষা ফলাফল ও শিক্ষার্থী ব্যবস্থাপনা সিস্টেম (HSC Result & Student Management System).
 
-  <h1>Built with AI Studio</h2>
+## বৈশিষ্ট্যসমূহ (Features)
+- **রেজাল্ট এন্ট্রি (Result Entry):** শিক্ষার্থীভিত্তিক CQ, MCQ, PRA নম্বর এন্ট্রি ও স্বয়ংক্রিয় জিপিএ এবং গ্রেড নির্ধারণ।
+- **মেক রেজাল্ট (Make Result Generator):** একাডেমিক ট্রান্সক্রিপ্ট ও মার্কশিট জেনারেটর (বোর্ড নির্দেশিত ৫০/১০০ নম্বর গ্রেডিং স্কেল সমন্বিত)।
+- **এক্সেল শিট (Excell Sheet Generator):** সকল শিক্ষার্থীর বিষয়ভিত্তিক ও সামগ্রিক ফলাফল শিট, লাইভ ফিল্টারিং এবং XLSX / CSV এক্সপোর্ট সুবিধা।
+- **রেজাল্ট সেটিংস ও নীতিমালা (Result Settings):** লেটার গ্রেডিং স্কেল, বিষয়ভিত্তিক পূর্ণমান ও পাস মার্ক, এবং সার্বজনীন পাস/ফেল নীতিমালা কাস্টমাইজেশন।
+- **প্রবেশপত্র ও আসন বিন্যাস (Admit Card & Seat Plan):** স্বয়ংক্রিয় অ্যাডমিট কার্ড, সিট প্ল্যান ও রুম রিপোর্ট প্রস্তুতকরণ।
+- **ক্লাউড সিঙ্ক (Firebase Firestore):** রিয়েল-টাইম ডেটাবেজ ব্যাকআপ ও অফলাইন ক্যাশিং।
 
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+## টেকনোলজি স্ট্যাক (Tech Stack)
+- React 18 / TypeScript
+- Tailwind CSS / Lucide React
+- Firebase Firestore & Firebase Auth
+- Vite
+- XLSX / File-Saver

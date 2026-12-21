@@ -1,0 +1,6 @@
+{
+  "name": "রংপুর কলেজ ডাটা এন্ট্রি পোর্টাল",
+  "description": "রংপুর কলেজ, ডুমুরিয়া, খুলনা - শিক্ষার্থীদের ডাটা এন্ট্রি ও একাডেমিক ম্যানেজমেন্ট সিস্টেম।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

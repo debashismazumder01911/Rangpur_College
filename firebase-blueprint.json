@@ -1,0 +1,81 @@
+{
+  "entities": {
+    "student": {
+      "title": "Student",
+      "description": "Student records for exam admit cards, marksheets, and attendance cards",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "studentName": { "type": "string" },
+        "fatherName": { "type": "string" },
+        "motherName": { "type": "string" },
+        "classRoll": { "type": "string" },
+        "regNo": { "type": "string" },
+        "session": { "type": "string" },
+        "department": { "type": "string" },
+        "compulsorySubjects": { "type": "array" },
+        "groupSubjects": { "type": "array" },
+        "fourthSubject": { "type": "string" },
+        "subjectMarks": { "type": "object" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "studentName", "classRoll", "department"]
+    },
+    "resultMark": {
+      "title": "Result Mark",
+      "description": "Subject-wise mark entries for students",
+      "type": "object",
+      "properties": {
+        "roll": { "type": "string" },
+        "subject": { "type": "string" },
+        "exam": { "type": "string" },
+        "classYear": { "type": "string" },
+        "session": { "type": "string" },
+        "cq": { "type": "string" },
+        "mcq": { "type": "string" },
+        "pra": { "type": "string" },
+        "total": { "type": "string" },
+        "gpa": { "type": "string" },
+        "grade": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["roll", "subject", "exam", "session"]
+    },
+    "collegeInfo": {
+      "title": "College Info",
+      "description": "College metadata, name, EIIN, location, and center codes",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "location": { "type": "string" },
+        "code": { "type": "string" },
+        "eiin": { "type": "string" },
+        "centerCode": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      }
+    },
+    "examRoutine": {
+      "title": "Exam Routine",
+      "description": "Shared examination schedule routine with date, day, and subjects for Attendance Sheet and Admit Card",
+      "type": "object",
+      "properties": {
+        "items": { "type": "array" },
+        "updatedAt": { "type": "string" }
+      }
+    }
+  },
+  "firestore": {
+    "/students/{studentId}": {
+      "schema": "student",
+      "description": "Collection of student records"
+    },
+    "/result_marks/{markId}": {
+      "schema": "resultMark",
+      "description": "Collection of subject-wise mark entries"
+    },
+    "/system_settings/{settingId}": {
+      "schema": "collegeInfo",
+      "description": "System settings including college info and exam routine"
+    }
+  }
+}

@@ -1,0 +1,90 @@
+@import "tailwindcss";
+@import url('https://fonts.maateen.me/solaiman-lipi/font.css');
+
+@theme {
+  --font-sans: 'SolaimanLipi', 'Noto Sans Bengali', system-ui, -apple-system, sans-serif;
+}
+
+body, input, select, textarea, button {
+  font-family: 'SolaimanLipi', 'Noto Sans Bengali', system-ui, -apple-system, sans-serif;
+}
+
+@media print {
+  html, body, #root {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: auto !important;
+    overflow: visible !important;
+  }
+
+  /* Reset layout flex containers so pages flow naturally into print pages */
+  #root > div,
+  .max-w-7xl,
+  main {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    background: transparent !important;
+  }
+
+  /* Hide UI elements on print */
+  .no-print,
+  header,
+  aside,
+  button,
+  nav,
+  .print\:hidden {
+    display: none !important;
+  }
+
+  .print\:block {
+    display: block !important;
+  }
+
+  .print\:inline-block {
+    display: inline-block !important;
+  }
+
+  main {
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: visible !important;
+    background: transparent !important;
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+
+  .print-page {
+    page-break-after: always !important;
+    break-after: page !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .print-page:last-child {
+    page-break-after: auto !important;
+    break-after: auto !important;
+  }
+
+  .card-print-box {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+    box-sizing: border-box !important;
+  }
+
+  @page {
+    size: A4 portrait;
+    margin: 6mm 6mm;
+  }
+}
